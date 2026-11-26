@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# productshowcase — 3D Product Showcase (Next.js)
 
-## Getting Started
+A product showcase web app built with Next.js 16, React 19 and TypeScript. Its main visual piece is a 3D cube scene component (`app/CubeScene.tsx`, ~17 KB) inside the App Router page — a showcase-style landing experience rather than a plain product list.
 
-First, run the development server:
+## Tech stack
+
+- Next.js 16 (App Router, `app/` directory) + React 19
+- TypeScript
+- Tailwind CSS 4 (via `@tailwindcss/postcss`)
+- ESLint (Next.js config)
+
+## How to run
 
 ```bash
+git clone https://github.com/ApnaShashank/productshowcase.git
+cd productshowcase
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser. Other scripts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build  # production build
+npm start      # run the production build
+npm run lint   # lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+- `app/` — Next.js App Router files, including `CubeScene.tsx` (the 3D cube scene), `page`/`layout` and `globals.css`
+- `public/` — static assets
+- `next.config.ts`, `tsconfig.json`, `postcss.config.mjs`, `eslint.config.mjs` — project configuration
+- `vercel.json` — Vercel deployment configuration
 
-To learn more about Next.js, take a look at the following resources:
+## Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Shashank Gupta** — [GitHub](https://github.com/ApnaShashank) · [Portfolio](https://shashankqoder.vercel.app)
